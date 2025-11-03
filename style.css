@@ -1,0 +1,531 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+img {
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+.bottom-m {
+    margin-bottom: 50px;
+}
+
+.flex {
+    display: flex;
+}
+
+.j-center {
+    justify-content: center;
+}
+
+.relative {
+    position: relative;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.align {
+    align-items: center;
+}
+
+.top-heading {
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #000;
+    letter-spacing: 0.5px;
+}
+
+.sub-heading {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 35px;
+    color: #000;
+    letter-spacing: 0.5px;
+}
+
+.sub-text {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 30px;
+    color: #000;
+    letter-spacing: 0.5px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+header.header-list {
+    padding: 28px 0;
+}
+
+.announcement-bar {
+    padding: 15px 0 0;
+}
+
+.right-announcement {
+    gap: 20px;
+}
+
+.right-header-item {
+    gap: 18px;
+}
+
+.get-kitchen-design {
+    display: block;
+    background: #32CD32;
+    padding: 4px 10px;
+    border-radius: 12px;
+    color: #fff;
+}
+
+.right-header-item a {
+    font-weight: 600;
+    font-size: 18px;
+    /* opacity: 0.6; */
+}
+
+.baner-desc p {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 30px;
+    color: #fff;
+    letter-spacing: 0.5px;
+}
+
+.baner-desc h2 {
+    color: #fff;
+    padding-bottom: 35px;
+}
+
+.banner-wrapper {
+    position: absolute;
+    top: 50%;
+    width: 80%;
+    transform: translate(-50%, -50%);
+    left: 50%;
+}
+
+.banner-list {
+    padding-left: 35px;
+    padding-top: 35px;
+}
+
+.banner-form {
+    background: #efeaea;
+    padding: 30px 20px;
+    border-radius: 10px;
+}
+
+.banner-form h2 {
+    font-weight: 600;
+    font-size: 23px;
+    padding-bottom: 15px;
+}
+
+.banner-forms {
+    flex-direction: column;
+}
+
+.banner-forms.flex input {
+    background: #fff;
+    opacity: 0.5;
+    padding: 8px;
+    margin: 10px 0;
+    border: 1px solid #000;
+    font-size: 17px;
+    border-radius: 5px;
+}
+
+.form-btn-baner a,
+.v-button-text a {
+    display: inline-block;
+    background: #32CD32;
+    padding: 8px 21px;
+    border-radius: 15px;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.form-question.sub-text {
+    font-size: 16px;
+    line-height: 28px;
+}
+
+.service-pro-left {
+    width: 50%;
+}
+
+.service-pro-row {
+    gap: 50px;
+}
+
+.service-pro-left h2 {
+    padding-bottom: 20px;
+}
+
+.service-process-sec h1 {
+    margin-bottom: 50px;
+}
+
+.service-pro-row:nth-child(even) {
+    background: #eee;
+    flex-direction: row-reverse;
+}
+
+.service-pro-row img {
+    width: 100%;
+    display: block;
+}
+
+.designer-card {
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+    padding: 20px 20px;
+}
+
+.testimonial-rating {
+    padding: 10px 0;
+}
+
+.cards-name-item .sub-heading {
+    font-size: 20px;
+}
+
+.cards-name-item .sub-text {
+    font-size: 15px;
+    opacity: 0.5;
+    line-height: 18px;
+}
+
+.testimonial-date.sub-text {
+    font-size: 18px;
+    opacity: 0.5;
+}
+
+.testimonial-rating .star {
+    font-size: 20px;
+    color: #f5a623;
+    font-weight: 800;
+    line-height: 18px;
+}
+
+button.card-prev,
+button.card-next {
+    font-size: 20px;
+    background: none;
+    border: none;
+    border-radius: 50px;
+    padding: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 3px;
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+button.card-prev {
+    top: 50%;
+    left: 0;
+    z-index: 2;
+    background: #fff;
+}
+
+button.card-next {
+    top: 50%;
+    right: 0;
+    z-index: 2;
+    background: #fff;
+}
+
+.designer-card {
+    margin: 12px;
+}
+
+.finish-img a {
+    display: block;
+    margin: 20px;
+}
+
+.accordion-item .accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 380ms cubic-bezier(.2, .9, .3, 1), padding 300ms;
+    padding: 0 5px;
+}
+
+.accordion-item.active .accordion-content {
+    max-height: 800px;
+    padding: 12px 0px;
+}
+
+.accordion-item .sub-heading {
+    font-size: 18px;
+}
+
+.accordion {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #000;
+    margin-bottom: 20px;
+    padding-bottom: 40px;
+}
+
+.accordion-item.active span i {
+    transform: rotate(180deg);
+}
+
+.kitchen-design-faq {
+    background: #f7f7f7;
+    padding-top: 30px;
+}
+
+.accordion-item:nth-child(4) {
+    border: none;
+    margin-bottom: 0px;
+}
+
+.luis-add {
+    margin-bottom: 35px;
+}
+
+.cus-exp-item {
+    gap: 70px;
+}
+
+.footer {
+    background: #f7f7f7;
+    padding: 20px 0;
+}
+
+.visit-us .cus-exp-desc {
+    width: 100%;
+    max-width: 621px;
+    text-align: left;
+}
+
+.v-button-text {
+    margin-top: 35px;
+}
+
+.visit-us .cus-exp-left {
+    width: 45%;
+}
+
+/* ------Shop Flooring By Type------ */
+.floring-type-img {
+    margin: 0 10px;
+}
+
+/* ------Shop Flooring By Type------ */
+@media(max-width: 1100px) {
+
+    .baner-desc h2 {
+        padding-bottom: 12px;
+    }
+
+    .banner-form {
+        padding: 12px;
+    }
+
+    .sub-text {
+        font-size: 16px;
+    }
+}
+
+@media(max-width: 991px) {
+    .banner {
+        background-image: url(images/1.jpg);
+        width: 100%;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 88%;
+        padding: 50px 20px;
+    }
+
+    .banner-wrapper {
+        flex-direction: column;
+        gap: 50px;
+        position: unset;
+        transform: unset;
+        width: 100%;
+    }
+
+    .banner-img {
+        display: none;
+    }
+
+    .announcement-bar .sub-text {
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+    .right-header-item a {
+        font-size: 14px;
+    }
+
+    .right-header-item {
+        gap: 14px;
+    }
+
+    .banner-form {
+        background: none;
+    }
+
+    .banner-form h2 {
+        color: #fff;
+    }
+
+    .form-question.sub-text {
+        color: #fff;
+    }
+
+    .service-pro-row {
+        gap: 20px;
+    }
+
+    .accordion-item .sub-heading {
+        font-size: 16px;
+        line-height: 23px;
+    }
+
+    .accordion-item.active .accordion-content {
+        padding: 10px 10px;
+    }
+
+    .accordion {
+        width: 95%;
+    }
+
+    .accordion-item {
+        padding-bottom: 20px;
+    }
+}
+
+@media(max-width: 767px) {
+
+    .announcement-bar .flex.align.space-between,
+    header.header-list,
+    .service-pro-row {
+        flex-direction: column;
+    }
+
+    .service-pro-row:nth-child(even) {
+        background: #fff;
+        flex-direction: column;
+        margin: 50px 0;
+    }
+
+    .right-announcement {
+        gap: 5px;
+    }
+
+    .right-header-item {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 20px
+    }
+
+    header.header-list {
+        padding: 17px 0;
+    }
+
+    .service-pro-left,
+    .service-pro-right {
+        width: 100%;
+    }
+
+    .top-heading {
+        font-size: 25px;
+    }
+
+    .finish-img a {
+        margin: 10px;
+    }
+
+    .cus-exp-item.flex.align {
+        flex-wrap: wrap;
+    }
+
+    .visit-us .cus-exp-left {
+        width: 100%;
+    }
+}
+
+@media(max-width: 479px) {
+    .top-heading {
+        font-size: 25px;
+    }
+
+    .baner-desc p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .banner-list {
+        padding-top: 15px;
+    }
+
+    .banner-form h2 {
+        font-size: 18px;
+        padding-bottom: 5px;
+    }
+
+    .banner-forms.flex input {
+        padding: 5px;
+        margin: 5px 0;
+        font-size: 12px;
+    }
+
+    .form-btn-baner a {
+        padding: 5px 16px;
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    .form-question.sub-text {
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+    .right-header-item {
+        gap: 8px;
+    }
+
+    .right-header-item a {
+        font-size: 13px;
+    }
+}
+
+@media(max-width: 389px) {
+    .right-announcement .sub-text {
+        font-size: 10px;
+        line-height: 20px;
+    }
+}
